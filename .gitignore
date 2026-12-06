@@ -1,0 +1,22 @@
+# MATLAB 自动生成的临时文件
+*.asv
+*.m~
+*.autosave
+*.bak
+*.tmp
+*.log
+*.txt.bak
+
+# App 打包产物（体积大，不入库）
+release/
+build/
+*.mltbx
+*.exe
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 演示输出
+demo_result.png
